@@ -1,0 +1,52 @@
+type: spec.insomnia.rest/5.0
+schema_version: "5.1"
+name: Git
+meta:
+  id: wrk_3f54fdb3483e4ba18a559643655380cc
+  created: 1770012076379
+  modified: 1770012076379
+  description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_08966a726853d555de6cfc993ae41c8da5dcacb5
+    created: 1770012076412
+    modified: 1770012076412
+environments:
+  name: Base Environment
+  meta:
+    id: env_08966a726853d555de6cfc993ae41c8da5dcacb5
+    created: 1770012076406
+    modified: 1770012076406
+    isPrivate: false
+spec:
+  contents:
+    openapi: 3.0.0
+    info:
+      title: Open Api Specification
+      version: 1.0.0
+      description: This tells about the api.
+      contact:
+        name: naman
+        email: naman@support.com
+    servers:
+      - url: http://httpbin.org:80
+        description: This is the actual backend server.
+    tags:
+      - name: kong-api
+        description: This is the tag of the kong.
+    paths:
+      /kong-routes:
+        get:
+          summary: This is the paths that direct to the service.
+          description: This shows the path of the service.
+          operationId: abcd
+          tags:
+            - kong-api
+          responses:
+            "200":
+              description: ok
+  meta:
+    id: spc_63390351b7c64fd49aa9a70343c152eb
+    created: 1770012076401
+    modified: 1770012103759

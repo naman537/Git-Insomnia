@@ -1,0 +1,47 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_48cd76415cc84e6588cf294fc06ce116
+  created: 1770012178242
+  modified: 1770012178242
+  description: ""
+collection:
+  - url: "{{ _.base_url }}/kong-routes"
+    name: My first request
+    meta:
+      id: req_e4c713b063e44acbabaffad7b80a6d55
+      created: 1770012178325
+      modified: 1770012274955
+      isPrivate: false
+      description: ""
+      sortKey: -1770012178325
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.2.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_599e98454b4a02b45e16df7dcd9c6b066f9c8d7e
+    created: 1770012178282
+    modified: 1770012178282
+environments:
+  name: Base Environment
+  meta:
+    id: env_599e98454b4a02b45e16df7dcd9c6b066f9c8d7e
+    created: 1770012178271
+    modified: 1770012243947
+    isPrivate: false
+  data:
+    base_url: http://localhost:8000
